@@ -18,7 +18,9 @@
 
 ![Поиск на Mac](images/search.webp)
 
-![Жанры на Mac](images/genres.webp)
+![Каталог на Mac](images/genres.webp)
+
+![Случайные книги на Mac](images/chance.webp)
 
 ## iPhone и iPad
 
