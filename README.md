@@ -1,32 +1,40 @@
-# Звукбук
+# Звукбук (v1.4)
 
-«Звукбук» — бесплатное приложение для прослушивания русскоязычных аудиокниг с knigavuhe.org на Mac, iPhone и iPad. На Mac книги также можно скачивать для прослушивания без интернета.
+«Звукбук» — бесплатное приложение для прослушивания русскоязычных аудиокниг с knigavuhe.org на Mac, iPhone, iPad и Apple Watch. На Mac книги можно скачивать в очередь для прослушивания без интернета, а с iPhone — загружать прямо на Apple Watch.
 
-На главной собраны новинки, популярные и обновляемые книги. Можно искать по названию, автору или циклу, просматривать жанры и открывать книги по ссылке. Плеер запоминает позицию и скорость воспроизведения. После входа доступны книжная полка и история прослушиваний.
+**Версия 1.4 для iOS, iPadOS и watchOS отправлена на проверку в App Store.** Текущая версия уже доступна в [App Store](https://apps.apple.com/ru/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990), а сборка 1.4 для macOS доступна в разделе [Релизы](https://github.com/cyprus-team/zvukbook/releases).
 
-**В ближайшее время планируем отправить версию для iPhone и iPad на проверку Apple. Релиз в App Store ожидается после одобрения.**
+[Страница приложения](https://cyprus-team.com/zvukbook) · [App Store](https://apps.apple.com/ru/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990) · [Сайт студии](https://cyprus-team.com/) · [История изменений](https://github.com/cyprus-team/zvukbook/releases)
 
-[Страница приложения](https://cyprus-team.com/zvukbook) · [Сайт студии](https://cyprus-team.com/) · [История изменений](https://github.com/cyprus-team/zvukbook/releases)
+## Что нового в версии 1.4
+
+- **Apple Watch и автономное прослушивание**: управление плеером с часов, регулировка громкости колёсиком Digital Crown, библиотека книг («Продолжить», «Полка», «История») и загрузка аудиокниг прямо в память часов с синхронизацией прогресса.
+- **Новый дизайн книги и плеера**: переработанная карточка книги и полноэкранный плеер с адаптивным фоном, подстраивающимся под цвета обложки, быстрый переход из плеера к книге и мгновенная загрузка обложек без мигания.
+- **Комфорт ежедневного прослушивания**: раздел «Продолжить слушать» на главной, интерактивный виджет для экрана «Домой» с обложкой и управлением воспроизведением, закладки, таймер сна, настраиваемый шаг перемотки, Smart Resume (мягкий откат после паузы) и сохранение позиции даже без входа в аккаунт.
+- **Настройки каталога и аккаунта**: восстановление последнего плеера при запуске, автоматическая очистка дослушанных книг и опция скрытия книг «Литрес» в профиле.
+- **Более широкая совместимость**: снижены минимальные требования — теперь поддерживаются **macOS 14+**, **iOS / iPadOS 17+** и **watchOS 10+**.
 
 ## macOS
 
-[Скачать версию для Mac](https://github.com/cyprus-team/zvukbook/releases/latest/download/Zvukbook.dmg). Требуется macOS 26 или новее. Сборка подходит для Apple silicon и Intel, подписана сертификатом Developer ID и прошла нотаризацию Apple.
+[Скачать версию 1.4 для Mac](https://github.com/cyprus-team/zvukbook/releases/latest/download/Zvukbook.dmg). Требуется **macOS 14 или новее**. Сборка подходит для Apple silicon и Intel, подписана сертификатом Developer ID и прошла нотаризацию Apple.
 
-![Главная на Mac](images/home.webp)
+![Обзор на Mac](images/home.webp)
+
+![Каталог и жанры на Mac](images/genres.webp)
 
 ![Страница книги на Mac](images/book.webp)
 
-![Поиск на Mac](images/search.webp)
+![Плеер на Mac](images/player.webp)
 
-![Каталог на Mac](images/genres.webp)
+## iPhone, iPad и Apple Watch
 
-![Случайные книги на Mac](images/chance.webp)
+Требуется **iOS / iPadOS 17 и новее** и **watchOS 10 и новее**. Поддерживается потоковое и фоновое воспроизведение, виджет на экране «Домой», а также автономная загрузка аудиокниг на Apple Watch.
 
-## iPhone и iPad
+| Устройство | Главная | Жанры | Страница книги | Плеер |
+| --- | --- | --- | --- | --- |
+| iPhone | <img src="images/mobile/iphone.jpg" width="165" alt="Главная на iPhone"> | <img src="images/mobile/iphone-genres.jpg" width="165" alt="Жанры на iPhone"> | <img src="images/mobile/iphone-book.jpg" width="165" alt="Страница книги на iPhone"> | <img src="images/mobile/iphone-player.jpg" width="165" alt="Плеер на iPhone"> |
+| iPad | <img src="images/mobile/ipad.jpg" width="210" alt="Главная на iPad"> | <img src="images/mobile/ipad-genres.jpg" width="210" alt="Жанры на iPad"> | <img src="images/mobile/ipad-book.jpg" width="210" alt="Страница книги на iPad"> | <img src="images/mobile/ipad-player.jpg" width="210" alt="Плеер на iPad"> |
 
-Требуется iOS или iPadOS 26 и новее. Поддерживается потоковое и фоновое воспроизведение.
+### Apple Watch
 
-| Устройство | Главная | Поиск | Страница книги |
-| --- | --- | --- | --- |
-| iPhone | <img src="images/mobile/iphone.jpg" width="180" alt="Главная на iPhone"> | <img src="images/mobile/iphone-search.jpg" width="180" alt="Поиск книг на iPhone"> | <img src="images/mobile/iphone-book.jpg" width="180" alt="Страница книги на iPhone"> |
-| iPad | <img src="images/mobile/ipad.jpg" width="245" alt="Главная на iPad"> | <img src="images/mobile/ipad-search.jpg" width="245" alt="Поиск книг на iPad"> | <img src="images/mobile/ipad-book.jpg" width="245" alt="Страница книги на iPad"> |
+<img src="images/mobile/watch.jpg" width="210" alt="Звукбук на Apple Watch">
