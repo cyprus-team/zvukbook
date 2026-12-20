@@ -2,9 +2,9 @@
 
 «Звукбук» — бесплатное приложение для прослушивания русскоязычных аудиокниг с knigavuhe.org на Mac, iPhone, iPad и Apple Watch. На Mac книги можно скачивать в очередь для прослушивания без интернета, а с iPhone — загружать прямо на Apple Watch.
 
-**Версия 1.4 для iOS, iPadOS и watchOS отправлена на проверку в App Store.** Текущая версия уже доступна в [App Store](https://apps.apple.com/ru/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990), а сборка 1.4 для macOS доступна в разделе [Релизы](https://github.com/cyprus-team/zvukbook/releases).
+**Версия 1.4 для macOS, iPhone, iPad и Apple Watch принята Apple и доступна для скачивания в [App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/).** Сборка 1.4 для macOS также доступна в виде DMG-образа в разделе [Релизы](https://github.com/cyprus-team/zvukbook/releases).
 
-[Страница приложения](https://cyprus-team.com/zvukbook) · [App Store](https://apps.apple.com/ru/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990) · [Сайт студии](https://cyprus-team.com/) · [История изменений](https://github.com/cyprus-team/zvukbook/releases)
+[Страница приложения](https://cyprus-team.com/zvukbook) · [App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/) · [Сайт студии](https://cyprus-team.com/) · [История изменений](https://github.com/cyprus-team/zvukbook/releases)
 
 ## Что нового в версии 1.4
 
@@ -16,7 +16,7 @@
 
 ## macOS
 
-[Скачать версию 1.4 для Mac](https://github.com/cyprus-team/zvukbook/releases/latest/download/Zvukbook.dmg). Требуется **macOS 14 или новее**. Сборка подходит для Apple silicon и Intel, подписана сертификатом Developer ID и прошла нотаризацию Apple.
+[Скачать в Mac App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/) или [скачать DMG (версия 1.4)](https://github.com/cyprus-team/zvukbook/releases/latest/download/Zvukbook.dmg). Требуется **macOS 14 или новее**. Сборка подходит для Apple silicon и Intel, подписана сертификатом Developer ID и прошла нотаризацию Apple.
 
 ![Обзор на Mac](images/home.webp)
 
@@ -28,7 +28,7 @@
 
 ## iPhone, iPad и Apple Watch
 
-Требуется **iOS / iPadOS 17 и новее** и **watchOS 10 и новее**. Поддерживается потоковое и фоновое воспроизведение, виджет на экране «Домой», а также автономная загрузка аудиокниг на Apple Watch.
+[Скачать в App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/). Требуется **iOS / iPadOS 17 и новее** и **watchOS 10 и новее**. Поддерживается потоковое и фоновое воспроизведение, виджет на экране «Домой», а также автономная загрузка аудиокниг на Apple Watch.
 
 | Устройство | Главная | Жанры | Страница книги | Плеер |
 | --- | --- | --- | --- | --- |
