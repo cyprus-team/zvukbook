@@ -1,13 +1,14 @@
-# Звукбук (v1.5)
+# Звукбук (v1.5.1)
 
 «Звукбук» — бесплатное приложение для прослушивания русскоязычных аудиокниг с knigavuhe.org на Mac, iPhone, iPad и Apple Watch. На Mac книги можно скачивать в очередь для прослушивания без интернета, а с iPhone — загружать прямо на Apple Watch.
 
-**Версия 1.5 для iPhone, iPad и Apple Watch уже доступна в [App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/).** Для macOS в Mac App Store пока доступна версия 1.4 (обновление 1.5 проходит проверку Apple), а свежая сборка 1.5 для Mac уже доступна в виде DMG-образа в разделе [Релизы](https://github.com/cyprus-team/zvukbook/releases).
+**Версия 1.5 для iPhone, iPad и Apple Watch уже доступна в [App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/).** Для macOS в Mac App Store пока доступна версия 1.4 (обновление проходит проверку Apple), а свежая сборка **1.5.1** для Mac уже доступна в виде DMG-образа в разделе [Релизы](https://github.com/cyprus-team/zvukbook/releases).
 
 [Страница приложения](https://cyprus-team.com/zvukbook) · [App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/) · [Сайт студии](https://cyprus-team.com/) · [История изменений](https://github.com/cyprus-team/zvukbook/releases)
 
-## Что нового в версии 1.5
+## Что нового в версии 1.5.1
 
+- **Исправление «Ленты» и списков с датами**: на страницах с разделителями по датам (в «Ленте» и новинках) теперь корректно отображаются все книги, а не только последняя на странице.
 - **Циклы без остановки**: после прослушивания книги приложение предлагает следующую из цикла. В настройках плеера можно включить её автоматическую загрузку по Wi‑Fi, тогда она начнётся даже без интернета.
 - **Статистика прослушивания**: время за день и неделю, дни подряд и книги, дослушанные за год. Открывается в профиле.
 - **Закладки в iCloud**: закладки с заметками синхронизируются через iCloud между Mac, iPhone и iPad, а на Apple Watch их можно ставить и без телефона — они появятся на iPhone позже.
@@ -17,7 +18,7 @@
 
 ## macOS
 
-[Скачать DMG (версия 1.5)](https://github.com/cyprus-team/zvukbook/releases/latest/download/Zvukbook.dmg) или [открыть в Mac App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/) (доступна версия 1.4, обновление 1.5 на проверке). Требуется **macOS 14 или новее**. Сборка подходит для Apple silicon и Intel, подписана сертификатом Developer ID и прошла нотаризацию Apple.
+[Скачать DMG (версия 1.5.1)](https://github.com/cyprus-team/zvukbook/releases/latest/download/Zvukbook.dmg) или [открыть в Mac App Store](https://apps.apple.com/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B1%D1%83%D0%BA/id6839804990/) (доступна версия 1.4, обновление на проверке). Требуется **macOS 14 или новее**. Сборка подходит для Apple silicon и Intel, подписана сертификатом Developer ID и прошла нотаризацию Apple.
 
 ![Обзор на Mac](images/home.webp)
 
